@@ -1,2 +1,2 @@
 # DecodeLabs-Tasks
-Python Programing Internships 
+Python Programing Internship
